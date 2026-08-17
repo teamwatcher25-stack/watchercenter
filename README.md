@@ -94,4 +94,4 @@ npm run dev        # server :4000 · web :5173
 | POST | `/api/chat` | إرسال أمر إلى Webhook |
 | POST | `/api/hooks/inbound` | استقبال رد n8n |
 | POST | `/api/hooks/alerts` | استقبال تنبيه n8n |
-| POST | `/api/hooks/status` | تحديث حالة Webhook |
+| POST | `/api/hooks/status` | تحديث حالة Webhook |"# watchercenter" 
